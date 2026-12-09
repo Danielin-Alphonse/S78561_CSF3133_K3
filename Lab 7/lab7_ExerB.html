@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KampusFit Iron & Athletics Club</title>
+  <link rel="stylesheet" href="lab7_ExerB.css">
+  <script src="lab7_ExerB.js" defer></script>
+</head>
+<body>
+  <!-- Fixed left side navigation bar -->
+  <nav class="sidenav" aria-label="Primary navigation">
+    <div class="brand-tag">KAMPUSFIT</div>
+    <a href="#about">About</a>
+    <a href="#coach">Coach</a>
+    <a href="#join">Join</a>
+  </nav>
+
+  <!-- Main page content wrapper -->
+  <div class="page-wrapper">
+    <!-- Full-width banner with centered semi-transparent overlay -->
+    <header class="hero-banner">
+      <img src="kampusfit-banner.jpg" alt="Athletes lifting weights inside KampusFit gym">
+      <div class="hero-overlay">
+        <span class="badge">CAMPUS STRENGTH & CONDITIONING</span>
+        <h1>KAMPUSFIT GYM CLUB</h1>
+        <p>Train Hard. Lift Heavy. Push Past Your Limits.</p>
+      </div>
+    </header>
+
+    <!-- About section -->
+    <section id="about" class="content-section">
+      <h2>About KampusFit</h2>
+      <p>
+        KampusFit is the official campus strength, hypertrophy, and metabolic conditioning club.
+        Whether you are touching a barbell for the first time or chasing new personal records,
+        our structured weekly training blocks build real power, endurance, and discipline.
+      </p>
+      <div class="stats-strip">
+        <div class="stat-box"><strong>5x</strong><span>Weekly Sessions</span></div>
+        <div class="stat-box"><strong>100%</strong><span>Student-Powered</span></div>
+        <div class="stat-box"><strong>ALL</strong><span>Fitness Levels</span></div>
+      </div>
+    </section>
+
+    <!-- Coach profile card section -->
+    <section id="coach" class="content-section">
+      <h2>Meet Your Head Coach</h2>
+      <article class="profile-card">
+        <img src="coach-avatar.jpg" alt="Coach Danial Hakim in training gear" class="avatar">
+        <h3>Coach Danial Hakim</h3>
+        <p class="role">CSCS Certified Strength & Conditioning Coach</p>
+        <p class="bio">
+          Former varsity powerlifter specializing in compound barbell mechanics, athletic
+          conditioning, and injury-free progressive overload for busy university students.
+        </p>
+        <div class="social-links">
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="https://youtube.com" target="_blank" rel="noopener noreferrer">YouTube</a>
+          <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer">TikTok</a>
+        </div>
+        <button type="button" id="contact-coach-btn" class="btn-primary">Contact Coach</button>
+        <p id="contact-info" class="contact-note" aria-live="polite"></p>
+      </article>
+    </section>
+
+    <!-- Sign-up form placed over a gym background image -->
+    <section id="join" class="content-section">
+      <h2>Claim Your Gym Pass</h2>
+      <div class="form-bg">
+        <div class="form-card">
+          <!-- Form completion progress bar -->
+          <div class="progress-wrapper">
+            <div class="progress-track">
+              <div id="form-progress-bar" class="progress-fill">0%</div>
+            </div>
+            <p id="form-progress-text" aria-live="polite">0% completed</p>
+          </div>
+
+          <form id="membership-form">
+            <div class="form-group">
+              <label for="full-name">Full Name</label>
+              <input type="text" id="full-name" name="fullName" class="track-field" placeholder="e.g. Aiman Zulkifli" required>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Student E-mail</label>
+              <input type="email" id="email" name="email" class="track-field" placeholder="e.g. s12345@ocean.umt.edu.my" required>
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" class="track-field" placeholder="e.g. 012-3456789" required>
+            </div>
+
+            <div class="form-group">
+              <label for="activity">Preferred Training Track</label>
+              <select id="activity" name="activity" class="track-field" required>
+                <option value="">-- Choose your workout track --</option>
+                <option value="strength">Powerlifting & Barbell Strength</option>
+                <option value="hiit">MetCon & HIIT Conditioning</option>
+                <option value="hypertrophy">Hypertrophy & Body Recomp</option>
+                <option value="calisthenics">Calisthenics & Core</option>
+              </select>
+            </div>
+
+            <button type="submit" class="btn-primary btn-full">Lock In Membership</button>
+            <p id="submit-feedback" class="submit-msg" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
