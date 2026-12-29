@@ -1,0 +1,95 @@
+/* Theme custom properties and typography */
+:root {
+  --bs-primary: #5B21B6;
+  --bs-primary-rgb: 91, 33, 182;
+  --bs-body-font-family: "Plus Jakarta Sans", Arial, sans-serif;
+}
+
+h1, h2, h3, .navbar-brand {
+  font-family: "Poppins", Arial, sans-serif;
+}
+
+p {
+  line-height: 1.6;
+}
+
+/* Navigation bar and active link styling */
+.store-navbar {
+  background-color: #4C1D95;
+}
+
+.navbar-brand {
+  font-size: 1.4rem;
+  text-align: center;
+}
+
+.store-navbar .nav-link.active {
+  color: #FBBF24;
+  font-weight: 600;
+  border-bottom: 2px solid #FBBF24;
+}
+
+/* Hero banner and device card */
+.store-hero {
+  background-image: linear-gradient(115deg, #4C1D95 0%, #6D28D9 60%, #7C3AED 100%);
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-device-card {
+  background-color: rgba(25, 16, 56, 0.55);
+}
+
+/* Section headings and product cards */
+.section-title {
+  color: #1E1B4B;
+}
+
+.section-bar {
+  width: 56px;
+  height: 3px;
+  background-color: #FBBF24;
+  border-radius: 2px;
+}
+
+.card {
+  margin-bottom: 20px;
+  border-radius: 10px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+.product-thumb {
+  height: 165px;
+  background-size: cover;
+  background-position: center;
+}
+
+.product-thumb-1 {
+  background-image: linear-gradient(135deg, #A78BFA 0%, #6D28D9 100%);
+}
+
+.product-thumb-2 {
+  background-image: linear-gradient(135deg, #FBBF24 0%, #DB2777 55%, #5B21B6 100%);
+}
+
+.product-thumb-3 {
+  background-image: linear-gradient(135deg, #93C5FD 0%, #4338CA 55%, #1E1B4B 100%);
+}
+
+.product-price {
+  color: #5B21B6;
+  font-size: 1.05rem;
+}
+
+/* Footer styling */
+.store-footer {
+  background-color: #212529;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+}

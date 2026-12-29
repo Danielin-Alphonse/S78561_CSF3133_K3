@@ -1,0 +1,152 @@
+:root {
+  --brand: #0E7490;
+  --brand-dark: #0B3C49;
+  --brand-sand: #FDF6E7;
+  --brand-accent: #F2B544;
+  --bs-primary: #0E7490;
+  --bs-primary-rgb: 14, 116, 144;
+  --bs-body-color: #22333B;
+  --bs-body-font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+h1, h2, h3, .navbar-brand {
+  font-family: "Playfair Display", Georgia, serif;
+}
+
+.section-heading {
+  color: var(--brand-dark);
+}
+
+.section-underline {
+  width: 54px;
+  height: 3px;
+  background-color: var(--brand-accent);
+  border-radius: 2px;
+}
+
+.btn-resort-accent {
+  background-color: var(--brand-accent);
+  border-color: var(--brand-accent);
+  color: #1B262C;
+}
+
+.btn-resort-accent:hover,
+.btn-resort-accent:focus {
+  background-color: #E0A22E;
+  border-color: #E0A22E;
+  color: #1B262C;
+}
+
+.resort-navbar {
+  background-color: var(--brand-dark);
+}
+
+.brand-logo {
+  display: inline-flex;
+  align-items: center;
+}
+
+.resort-navbar .nav-link {
+  color: rgba(255, 255, 255, 0.85);
+  font-weight: 500;
+  padding-bottom: 0.35rem;
+  border-bottom: 2px solid transparent;
+}
+
+.resort-navbar .nav-link:hover,
+.resort-navbar .nav-link.active {
+  color: #FFFFFF;
+  border-bottom-color: var(--brand-accent);
+}
+
+.hero-slide {
+  min-height: 440px;
+  background-size: cover;
+  background-position: center;
+  padding: 4.5rem 0;
+}
+
+.hero-slide-1 {
+  background-image: linear-gradient(120deg, rgba(11, 60, 73, 0.88), rgba(14, 116, 144, 0.78)),
+    linear-gradient(180deg, #0B3C49 0%, #0E7490 100%);
+}
+
+.hero-slide-2 {
+  background-image: linear-gradient(120deg, rgba(14, 116, 144, 0.85), rgba(11, 60, 73, 0.9)),
+    linear-gradient(180deg, #0E7490 0%, #083344 100%);
+}
+
+.hero-slide-3 {
+  background-image: linear-gradient(120deg, rgba(11, 60, 73, 0.9), rgba(20, 95, 118, 0.8)),
+    linear-gradient(180deg, #0B3C49 0%, #155E75 100%);
+}
+
+.hero-title {
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.35);
+}
+
+.hero-subtitle {
+  max-width: 600px;
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.3);
+  margin-bottom: 1.5rem;
+}
+
+.resort-sand-section {
+  background-color: var(--brand-sand);
+}
+
+.room-card {
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.room-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0.75rem 1.5rem rgba(11, 60, 73, 0.14);
+}
+
+.featured-room-card {
+  border: 2px solid var(--brand);
+}
+
+.room-thumb {
+  height: 175px;
+  background-size: cover;
+  background-position: center;
+}
+
+.room-thumb-1 {
+  background-image: linear-gradient(135deg, #74B9A6 0%, #0E7490 100%);
+}
+
+.room-thumb-2 {
+  background-image: linear-gradient(135deg, #F2B544 0%, #2A9D8F 55%, #0E7490 100%);
+}
+
+.room-thumb-3 {
+  background-image: linear-gradient(135deg, #A8DADC 0%, #457B9D 55%, #0B3C49 100%);
+}
+
+.room-price {
+  color: var(--brand-dark);
+  font-size: 1.05rem;
+}
+
+.resort-footer {
+  background-color: var(--brand-dark);
+}
+
+.footer-link {
+  color: rgba(255, 255, 255, 0.8);
+  text-decoration: none;
+}
+
+.footer-link:hover {
+  color: var(--brand-accent);
+  text-decoration: underline;
+}
