@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive JavaScript Quiz</title>
+    <!-- Link to external stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="quiz-app">
+        <!-- Header introducing the quiz -->
+        <header>
+            <h1>Web Development Quiz</h1>
+            <p>Test your knowledge of HTML, CSS, and JavaScript before the timer runs out!</p>
+        </header>
+
+        <main>
+            <!-- Start Screen Section -->
+            <section id="start-section" class="card">
+                <h2>Ready to begin?</h2>
+                <p>You will have <strong>15 seconds</strong> per question. Questions are shuffled every time you start.</p>
+                <button id="start-btn" class="btn primary-btn" onclick="startQuiz()">Start Quiz</button>
+            </section>
+
+            <!-- Active Quiz Section: Questions, Options, and Timer -->
+            <section id="quiz-section" class="card hidden">
+                <div class="quiz-top-bar">
+                    <span id="question-counter">Question 1 of 5</span>
+                    <div id="timer-box">Time Left: <span id="timer">15</span>s</div>
+                </div>
+
+                <h2 id="question-text">Question text goes here...</h2>
+
+                <!-- Answer options will be generated dynamically by JS -->
+                <div id="options-container" class="options-grid"></div>
+
+                <!-- Feedback Section (Correct / Incorrect / Time Up) -->
+                <section id="feedback-section" class="feedback hidden">
+                    <p id="feedback-text"></p>
+                </section>
+
+                <!-- Navigation / Action Buttons -->
+                <div class="controls">
+                    <button id="submit-btn" class="btn primary-btn" onclick="checkAnswer()" disabled>Submit Answer</button>
+                    <button id="next-btn" class="btn secondary-btn hidden" onclick="nextQuestion()">Next Question</button>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer displaying the user's score -->
+        <footer>
+            <p id="live-score">Score: <span id="score-display">0</span></p>
+            <div id="final-result" class="hidden">
+                <h3 id="final-score-text"></h3>
+                <button class="btn primary-btn" onclick="startQuiz()">Restart Quiz</button>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Link to external JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>
