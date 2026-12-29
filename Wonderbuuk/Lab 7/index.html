@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 7 - Personal Portfolio</title>
+    <!-- Font Awesome for Social Media Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 3. Side Navigation Bar (Vertical) -->
+    <nav class="sidenav" id="mySidenav">
+        <div class="nav-brand">MyPortfolio</div>
+        <a href="#hero"><i class="fa-solid fa-house"></i> Home</a>
+        <a href="#slideshow"><i class="fa-solid fa-images"></i> Gallery</a>
+        <a href="#profile"><i class="fa-solid fa-user"></i> Profile</a>
+        <a href="#skills"><i class="fa-solid fa-bars-progress"></i> Skills</a>
+        <a href="#faq"><i class="fa-solid fa-circle-question"></i> FAQs</a>
+        <a href="#contact"><i class="fa-solid fa-right-to-bracket"></i> Sign In</a>
+    </nav>
+
+    <!-- Main Content shifted right to accommodate side navigation -->
+    <main class="main-content">
+
+        <!-- 1. Transparent Image Text (Hero Section) -->
+        <section id="hero" class="hero-section">
+            <img src="https://picsum.photos/id/1/1200/500" alt="Workspace" class="hero-img">
+            <div class="hero-overlay-text">
+                <h1>Build, Design & Innovate</h1>
+                <p>Welcome to my Lab 7 Web Development Portfolio showcasing interactive HTML, CSS, and JavaScript components.</p>
+            </div>
+        </section>
+
+        <!-- 4. Automatic Slideshow -->
+        <section id="slideshow" class="section-box">
+            <h2 class="section-title">Featured Projects Slideshow</h2>
+            <div class="slideshow-container">
+                <div class="mySlides fade">
+                    <img src="https://picsum.photos/id/180/900/400" alt="Project 1">
+                    <div class="caption">Project 1: Responsive Web Dashboard</div>
+                </div>
+                <div class="mySlides fade">
+                    <img src="https://picsum.photos/id/201/900/400" alt="Project 2">
+                    <div class="caption">Project 2: Interactive JavaScript Quiz</div>
+                </div>
+                <div class="mySlides fade">
+                    <img src="https://picsum.photos/id/3/900/400" alt="Project 3">
+                    <div class="caption">Project 3: Modern E-Commerce UI</div>
+                </div>
+            </div>
+            <!-- Dots indicator -->
+            <div class="dots-container">
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+            </div>
+        </section>
+
+        <!-- 5. Profile Card -->
+        <section id="profile" class="section-box">
+            <h2 class="section-title">Developer Profile</h2>
+            <div class="profile-card">
+                <img src="https://picsum.photos/id/64/300/300" alt="Profile Picture" class="profile-img">
+                <h3>Alex Daniel</h3>
+                <p class="profile-title">Computer Science Student & Web Developer</p>
+                <p class="profile-desc">Passionate about clean UI design, responsive layouts, and interactive JavaScript applications.</p>
+                <div class="social-icons">
+                    <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Progress Bar -->
+        <section id="skills" class="section-box">
+            <h2 class="section-title">Project & Skill Progress</h2>
+            <p class="section-subtitle">Click the button below to animate the skill completion bar.</p>
+            
+            <div class="progress-wrapper">
+                <label>HTML & CSS Mastery</label>
+                <div class="progress-bg">
+                    <div id="htmlBar" class="progress-fill" data-target="90">0%</div>
+                </div>
+            </div>
+
+            <div class="progress-wrapper">
+                <label>JavaScript Interactivity</label>
+                <div class="progress-bg">
+                    <div id="jsBar" class="progress-fill js-color" data-target="80">0%</div>
+                </div>
+            </div>
+
+            <button class="action-btn" onclick="animateProgress()">Animate Progress Bars</button>
+        </section>
+
+        <!-- 7. Collapsible Section (FAQs) -->
+        <section id="faq" class="section-box">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+
+            <button class="collapsible">What technologies were used in this Lab 7 homepage?</button>
+            <div class="collapsible-content">
+                <p>This page uses semantic HTML5, external CSS3 (including Flexbox, media queries, and smooth scrolling), and vanilla JavaScript for DOM manipulation and interactivity.</p>
+            </div>
+
+            <button class="collapsible">How does the automatic slideshow work?</button>
+            <div class="collapsible-content">
+                <p>JavaScript hides all slides, displays the active slide, updates the indicator dots, and calls itself every 3 seconds using <code>setTimeout()</code>.</p>
+            </div>
+
+            <button class="collapsible">Is this layout responsive on smaller screens?</button>
+            <div class="collapsible-content">
+                <p>Yes! Media queries automatically adapt the side navigation bar into a compact top bar on mobile viewports under 768px.</p>
+            </div>
+        </section>
+
+        <!-- 2. Form on Image -->
+        <section id="contact" class="form-bg-section">
+            <form class="overlay-form" onsubmit="return handleFormSubmit(event)">
+                <h2>Member Sign In</h2>
+                <p>Access project source files and updates.</p>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+
+                <label for="psw">Password</label>
+                <input type="password" id="psw" placeholder="Enter your password" required>
+
+                <button type="submit" class="action-btn full-width">Login</button>
+                <p id="formMessage" class="form-msg"></p>
+            </form>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <p>© 2026 Lab 7 Web Design Project. All rights reserved.</p>
+        </footer>
+
+    </main>
+
+    <!-- External JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
